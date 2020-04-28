@@ -3,6 +3,33 @@ In this document we will show the details of how we have worked, the issues we h
 
 ---
 
+## Objetivos
+- [ ] Módulo de *Multilanguages*
+> Conseguir que la aplicación sea multilenguaje, dependiendo del idioma del OS.
+- Idiomas Disponibles:
+  - es_ES
+  - en_US
+
+- [ ] Módulo de Login con *Email/Password*.
+> Este módulo permitirá acceder al aplicación con una cuenta de correo eléctronico y contraseña.
+
+- [ ] Módulo de Login con Google Account.
+> Este módulo permitirá acceder al aplicación con una cuenta de Google.
+
+- [ ] Módulo de MultiPerfil.
+> Este módulo permitirá a un usuario tener más de un perfil para gestionar a diferentes personas. Este módulo será muy útil para familias que tengan a más de una persona diabetica.
+
+- [ ] Módulo de Lectura por NFC.
+> Este módulo gestionará la lectura de la parte *hardware* y obtendrá la información del nivel de glucosa.
+
+- [ ] Módulo de Estadistica e Historial.
+> Este módulo servirá para poder tener un control e historial de los niveles de glucosa.
+
+- [ ] Módulo de Automatización y configuración de reglas.
+> Este módulo consiste en una serie de configuraciones y reglas establecidas por el propio usuario con la finalidad de que la aplicación pueda, a partir del dato leído por NFC, indicar que cantidad de insulina se debe de añadir la persona.
+
+---
+
 ## Sprint 1
 
 ### Specifications
