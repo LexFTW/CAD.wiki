@@ -3,30 +3,25 @@ In this document we will show the details of how we have worked, the issues we h
 
 ---
 
-## Objetivos
-- [ ] Módulo de *Multilanguages*
-> Conseguir que la aplicación sea multilenguaje, dependiendo del idioma del OS.
-- Idiomas Disponibles:
+## Goals
+- [x] Multilanguage Module
+> Get the application to support different languages, depending on the language the user has indicated on their operating system.
+- Available languages:
   - es_ES
   - en_US
+  - pt_PT
 
-- [ ] Módulo de Login con *Email/Password*.
-> Este módulo permitirá acceder al aplicación con una cuenta de correo eléctronico y contraseña.
+- [x] Login with *Email/Password* Module
+> In this module the application will allow create account with email and password.
 
-- [ ] Módulo de Login con Google Account.
-> Este módulo permitirá acceder al aplicación con una cuenta de Google.
+- [ ] Login with Google Account (Cancelled)
+> In this module the application will allow sign in with Gmail Account.
 
-- [ ] Módulo de MultiPerfil.
-> Este módulo permitirá a un usuario tener más de un perfil para gestionar a diferentes personas. Este módulo será muy útil para familias que tengan a más de una persona diabetica.
+- [ ] NFC Reader Module.
+> This module will get the information about the glucose from the glucometer.
 
-- [ ] Módulo de Lectura por NFC.
-> Este módulo gestionará la lectura de la parte *hardware* y obtendrá la información del nivel de glucosa.
-
-- [ ] Módulo de Estadistica e Historial.
-> Este módulo servirá para poder tener un control e historial de los niveles de glucosa.
-
-- [ ] Módulo de Automatización y configuración de reglas.
-> Este módulo consiste en una serie de configuraciones y reglas establecidas por el propio usuario con la finalidad de que la aplicación pueda, a partir del dato leído por NFC, indicar que cantidad de insulina se debe de añadir la persona.
+- [ ] Module about the Information about the Pacient.
+> It will have the functionality of generating reports on how the patient manages his diabetes. So it will allow you to send information or to be able to correct errors more accurately and easily.
 
 ---
 
