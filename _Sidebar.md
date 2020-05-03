@@ -5,4 +5,4 @@
   * [Backlog](wiki/backlog)
   * [Sprint #1](wiki/Sprint-%231)
   * [Sprint #2](wiki/Sprint-%232)
-  * Sprint #3
+  * [Sprint #3](wiki/Sprint-%233)
