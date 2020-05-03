@@ -1,6 +1,6 @@
 * [Home](wiki/)
-* [About DCA](wiki/about-dca)
-* [Technology used](wiki/techonoloy-used)
+* About DCA
+* Technology used
 * [Project](wiki/project)
   * Backlog
   * [Sprint #1](wiki/Sprint-%231)
