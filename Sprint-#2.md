@@ -12,7 +12,7 @@ In this sprint we maked the next funcionalities:
   - Register Screen
   - User Screen
 
-## Fixes
+### Fixes
 During sprint 2, we modified and fixed certain aspects of the previous sprint.
 * The functions for Sign In in our project, we move to another files inside the functions folder, we have always tried to comply with the S of SOLID, but always looking first for the application to be functional before.
 
