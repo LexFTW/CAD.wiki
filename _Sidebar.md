@@ -1,8 +1,8 @@
-* [Home](wiki/home)
+* [Home](https://github.com/LexFTW/CAD/wiki/home)
 * About DCA
 * Technology used
-* [Project](wiki/project)
-  * [Backlog](wiki/backlog)
-  * [Sprint #1](wiki/Sprint-%231)
-  * [Sprint #2](wiki/Sprint-%232)
-  * [Sprint #3](wiki/Sprint-%233)
+* [Project](https://github.com/LexFTW/CAD/wiki/project)
+  * [Backlog](https://github.com/LexFTW/CAD/wiki/backlog)
+  * [Sprint #1](https://github.com/LexFTW/CAD/wiki/Sprint-%231)
+  * [Sprint #2](https://github.com/LexFTW/CAD/wiki/Sprint-%232)
+  * [Sprint #3](https://github.com/LexFTW/CAD/wiki/Sprint-%233)
