@@ -1,7 +1,6 @@
-## Backlog
-
 In this page you will find the all project specifications.
----
+
+
 - [x] Make a Architecture Project ![Sprint 1](https://img.shields.io/badge/sprint-1-blue)
 - [x] Configure Firebase Authentication ![Sprint 1](https://img.shields.io/badge/sprint-1-blue)
 - [x] Make Login Screen ![Sprint 1](https://img.shields.io/badge/sprint-1-blue)
