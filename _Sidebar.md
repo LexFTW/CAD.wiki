@@ -1,4 +1,4 @@
-* [Home](wiki)
+* [Home](wiki/home)
 * About DCA
 * Technology used
 * [Project](wiki/project)
