@@ -1,1 +1,8 @@
-Welcome to the CAD wiki!
+Welcome to DCA (Diabetes Control & Automation) Wiki. In this documentation you will find the details about this project and how we have been working, and unlike README, we will explain more in depth the motivations of doing this project. 
+
+Next, a table with the contents you can find about this Wiki Page.
+
+| About DCA  | Project Details | Technologies used |
+| ------------- | ------------- | ------------- | 
+| About DCA   | Project Details | Technologies used |
+| Introducing DCA - why we built it and what it does. | Documentation about how we have been working - backlogs, sprints... |
