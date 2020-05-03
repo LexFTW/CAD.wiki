@@ -3,6 +3,6 @@ Welcome to DCA (Diabetes Control & Automation) Wiki. In this documentation you w
 Next, a table with the contents you can find about this Wiki Page.
 
 | About DCA  | Project Details | Technologies used |
-| ------------- | ------------- | ------------- | 
+| :---: | :---: | :--: | 
 | About DCA   | Project Details | Technologies used |
 | Introducing DCA - why we built it and what it does. | Documentation about how we have been working - backlogs, sprints... |
