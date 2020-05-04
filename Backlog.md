@@ -23,3 +23,4 @@ In this page you will find the all project specifications.
 - [ ] Calculate Hba1c and eAG per month ![Sprint 3](https://img.shields.io/badge/sprint3-lightgreen)
 - [ ] Calculate Hba1c and eAG per trimester ![Sprint 3](https://img.shields.io/badge/sprint3-lightgreen)
 - [ ] Make a report with the resume of user data ![Sprint 3](https://img.shields.io/badge/sprint3-lightgreen)
+- [ ] Generate a PDF Report ![Sprint 3](https://img.shields.io/badge/sprint3-lightgreen)
