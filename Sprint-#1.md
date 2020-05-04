@@ -1,5 +1,3 @@
-## Sprint 1
-
 ### Specifications
 In this sprint we maked the next funcionalities:
 
