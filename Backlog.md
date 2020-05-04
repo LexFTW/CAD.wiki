@@ -19,6 +19,7 @@ In this page you will find the all project specifications.
 - [ ] Make TextInput Component for Settings in User Screen ![Sprint 2](https://img.shields.io/badge/sprint2-yellow) ![Paused](https://img.shields.io/badge/paused-darkred)
 - [ ] Make Historial Screen ![Sprint 3](https://img.shields.io/badge/sprint3-lightgreen)
 - [ ] Create a Collection in Firestore of user data collected per day ![Sprint 3](https://img.shields.io/badge/sprint3-lightgreen)
+- [ ] Make a DatePicker Modal to search user resume per day ![Sprint 3](https://img.shields.io/badge/sprint3-lightgreen)
 - [ ] Calculate Hba1c and eAG per day ![Sprint 3](https://img.shields.io/badge/sprint3-lightgreen)
 - [ ] Calculate Hba1c and eAG per month ![Sprint 3](https://img.shields.io/badge/sprint3-lightgreen)
 - [ ] Calculate Hba1c and eAG per trimester ![Sprint 3](https://img.shields.io/badge/sprint3-lightgreen)
