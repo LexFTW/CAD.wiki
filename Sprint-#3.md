@@ -1,16 +1,18 @@
 ### Specifications
 In this sprint we maked the next funcionalities:
 
-* Installation of necesary libraries (react-native-pdf-lib, react-native-modal-datetime-picker).
-* Create a Collection in Firestore of user data collected per day
-* Make a DatePicker Modal to search user resume per day
-* Calculate Hba1c and eAG per day
-* Calculate Hba1c and eAG per month
-* Make a report with the resume of user data
-* Generate a PDF Report
-* Calculate Hba1c and eAG per trimester
-* Screens:
-  - Historial Screen
+* Installation of necesary libraries (react-native-pdf-lib, react-native-modal-datetime-picker). (1 hora/s)
+* Create a Collection in Firestore of user data collected per day. (2 hora/s)
+* Make a DatePicker Modal to search user resume per day. (5 hora/s)
+* Calculate Hba1c and eAG per day / month / trimester (2 hora/s)
+* Make a report with the resume of user data (4 hora/s)
+* Generate a PDF Report (5 hora/s)
+* Fixes (8 hora/s)
+* Testing (6 hora/s)
+* To Investigate about the React and Frameworks (4 hora/s)
+* Screens: (5 hora/s)
+  - History Screen
+  - User Screen
 
 ### Fixes
 
