@@ -5,5 +5,5 @@ Next, a table with the contents you can find about this Wiki Page.
 | About DCA  | Project Details | Technologies used |
 | :---: | :---: | :--: | 
 | <img src="https://github.com/LexFTW/CAD/blob/develop/assets/images/wiki/interface.png" width="50px" /> | <img src="https://github.com/LexFTW/CAD/blob/develop/assets/images/wiki/gear.png" width="50px" /> | <img src="https://github.com/LexFTW/CAD/blob/develop/assets/images/wiki/man.png" width="50px" /> |
-| [About DCA](/wiki/about-dca) | [Project Details](/wiki/project) | [Technologies used](/wiki/technologies-used) |
+| [About DCA](https://github.com/LexFTW/CAD/wiki/About-DCA) | [Project Details](/wiki/project) | [Technologies used](/wiki/technologies-used) |
 | Introducing DCA - why we built it and what it does. | Documentation about how we have been working - backlogs, sprints... | Explanation about what languages and frameworks we use and why we have considered using them.
