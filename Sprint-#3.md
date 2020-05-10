@@ -18,3 +18,6 @@ In this sprint we maked the next funcionalities:
 ### Fixes
 
 ### Incidences
+During Sprint 3, we had certain incidents that have caused us to have to look for other ways and restructure certain aspects of the application so that it does not in any way affect to a large extent the objectives set:
+
+- The library to generate a PDF file, which we would use to generate the report, does not work properly. The alternative option is send a email with this report.
