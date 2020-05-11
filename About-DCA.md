@@ -1,5 +1,3 @@
-In this page you will find the information about DCA (what is dca, motivations...)
-
 ### What is DCA?
 DCA (Diabetes Control & Automation) is a project who seeks to help, using the new technologies, managment the diabetes in the most automated way posible.
 
