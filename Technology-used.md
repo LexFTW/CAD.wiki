@@ -9,3 +9,6 @@ Also, we thought about using Angular, but the learning curve was a little more d
 ### Who is Expo Framework?
 Expo is a framework that allow us a create an application web using React Native, also he has another libraries to facilitate some tasks.
 
+### What about Firebase?
+Firebase is a Cloud Service that bring us a differents services, how for example, a Real Time Database or Authentication Database, Event Functions and a Storage Cloud. We used this service as a backend of the project.
+
