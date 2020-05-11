@@ -28,3 +28,4 @@ In this page you will find the all project specifications.
 - [x] Generate a Email with the Report ![Sprint 3](https://img.shields.io/badge/sprint3-lightgreen) ![Hotfix](https://img.shields.io/badge/hotfix-pink)
 - [ ] Apply SOLID Principles (as far as possible) ![Sprint 4](https://img.shields.io/badge/sprint3-purple)
 - [ ] Make mock for simulate a 'Reader Process' ![Sprint 4](https://img.shields.io/badge/sprint3-purple)
+- [ ] Fixing errors and bugs ![Sprint 4](https://img.shields.io/badge/sprint3-purple)
