@@ -13,9 +13,13 @@ In this sprint we maked the next funcionalities:
 * To Investigate about the React and Frameworks (4 hora/s)
 * Screens: (5 hora/s)
   - History Screen
-  - User Screen
+  - User Screen (Updated)
+  - Reader Screen (Updated)
 
 ### Fixes
+During sprint 3, we modified and fixed certain aspects of the previous sprint.
+
+- We created new componentes with a view to simplifying and separate the work of the screens.
 
 ### Incidences
 During Sprint 3, we had certain incidents that have caused us to have to look for other ways and restructure certain aspects of the application so that it does not in any way affect to a large extent the objectives set:
