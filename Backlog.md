@@ -29,3 +29,4 @@ In this page you will find the all project specifications.
 - [ ] Apply SOLID Principles (as far as possible) ![Sprint 4](https://img.shields.io/badge/sprint3-purple)
 - [ ] Make mock for simulate a 'Reader Process' ![Sprint 4](https://img.shields.io/badge/sprint3-purple)
 - [ ] Fixing errors and bugs ![Sprint 4](https://img.shields.io/badge/sprint3-purple)
+- [ ] Finish pending specifications ![Sprint 4](https://img.shields.io/badge/sprint3-purple)
