@@ -3,3 +3,9 @@ In this project, we thought that a language that brought us something different 
 
 ### Why React Native?
 React Native is a language created by Facebook in 2015. This language allow us programming in JavaScript native and create applications mobile for Android and iOS. So, why we used React Native and not Java? How we said before, React Native allow us create an application for Android and iOS, but another advantage against Java is that it processes information much faster than an application made with it. Also exists anothers disadvantage against Java, but also is true that we wanted to contribute something different.
+
+Also, we thought about using Angular, but the learning curve was a little more difficult compared to React, and it’s not that fast.
+
+### Who is Expo Framework?
+Expo is a framework that allow us a create an application web using React Native, also he has another libraries to facilitate some tasks.
+
