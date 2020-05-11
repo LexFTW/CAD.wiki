@@ -1,0 +1,5 @@
+### What kind of languages we are use?
+In this project, we thought that a language that brought us something different from what we saw during our AMS course and that was better suited for our work was React Native next to the Expo framework.
+
+### Why React Native?
+React Native is a language created by Facebook in 2015. This language allow us programming in JavaScript native and create applications mobile for Android and iOS. So, why we used React Native and not Java? How we said before, React Native allow us create an application for Android and iOS, but another advantage against Java is that it processes information much faster than an application made with it. Also exists anothers disadvantage against Java, but also is true that we wanted to contribute something different.
