@@ -5,6 +5,7 @@ In this document we will show the details of how we have worked, the issues we h
 <p align="center">
   <img src="https://github.com/LexFTW/CAD/blob/master/assets/images/despliegue.jpg" />
 </p>
+
 ---
 
 ## Goals
