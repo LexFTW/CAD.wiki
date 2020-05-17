@@ -9,7 +9,7 @@ In this document we will show the details of how we have worked, the issues we h
 </p>
 
 > The App is used to connect to the NFC device with Firestore Cloud.
-> The App scans the device and sends the data to the Firestore Cloud at the same time that it shows them in it.
+> This, scans the device and sends the data to the Firestore Cloud at the same time that it shows them in it.
 
 ---
 
